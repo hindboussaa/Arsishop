@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arsishop | Luxury Perfumes</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6650938081"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-6650938081');
+</script>
+</head>
+<body>
+
+  
+
+
+
+  <div class="free-shipping-banner" id="freeShippingBanner">
+  <div class="scrolling-text">
+    🚚 Free Shipping on All Orders Over £50! Order Now & Save Big!
+  </div>
+</div>
+
+
+<!-- NAV -->
+<nav class="sticky-nav">
+  <h2 class="logo">Arsishop</h2>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#products">Shop</a>
+    <a href="#footer">Contact</a>
+  </div>
+</nav>
+
+
+
+
+  <!-- Account/Login -->
+  <div class="account-login">
+    <i class="fas fa-user"></i> 
+    <span id="account-text">Login / Sign Up</span>
+  </div>
+
+  <!-- Cart -->
+  <div class="cart" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</nav>
+<!-- ACCOUNT MODAL -->
+<div class="account-modal" id="account-modal">
+  <div class="modal-content">
+    <span class="close-modal" onclick="closeAccountModal()">✖</span>
+    
+    <h2 id="form-title">Login</h2>
+
+    <form id="account-form">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+      
+      <button type="submit">Continue</button>
+
+      <p id="toggle-text">
+        New here? 
+        <span onclick="toggleForm()" style="color:var(--gold); cursor:pointer;">
+          Create Account
+        </span>
+      </p>
+    </form>
+  </div>
+</div>
+
+
+
+
+<!-- HERO SLIDER -->
+<section class="hero-slider">
+  <div class="slide active">
+    <img src="images/d2.jpg" alt="Luxury Perfume">
+    <div class="slide-text">
+<h1>Smell Like Luxury — Without Paying Designer Prices</h1>
+<p>Long-lasting Arabic fragrances from £79</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="images/d8.jpg" alt="Exclusive Collection">
+    <div class="slide-text">
+      <h1>Exclusive Collection</h1>
+      <p>Unforgettable Scents</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="images/d5.jpg" alt="Exclusive Collection">
+    <div class="slide-text">
+      <h1>Exclusive Collection</h1>
+      <p>Unforgettable Scents</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="images/d9.jpg" alt="Exclusive Collection">
+    <div class="slide-text">
+      <h1>Exclusive Collection</h1>
+      <p>Unforgettable Scents</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </div><div class="slide">
+    <img src="images/d7.jpg" alt="Exclusive Collection">
+    <div class="slide-text">
+      <h1>Exclusive Collection</h1>
+      <p>Unforgettable Scents</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- STICKY BUY BUTTON -->
+<button class="sticky-buy" onclick="scrollToProducts()">Buy Now</button>
+
+<!-- PARALLAX -->
+<section class="parallax fade-in">
+  <h2>Experience True Luxury</h2>
+</section>
+
+<!-- CART ICON -->
+<div class="cart" onclick="toggleCart()">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cart-panel">
+  <button class="close-cart" onclick="toggleCart()">✖</button>
+  <h3>Your Basket</h3>
+  <ul id="cart-items-panel"></ul>
+  <div class="cart-total">Total: £<span id="cart-total-panel">0.00</span></div>
+  <button class="checkout-btn" onclick="openCheckoutModal()">Checkout</button>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkout-modal">
+  <div class="modal-content">
+    <span class="close-modal" onclick="closeCheckoutModal()">✖</span>
+    <h2>Complete Your Purchase</h2>
+    <ul id="modal-cart-items"></ul>
+    <p>Total: £<span id="modal-cart-total">0.00</span></p>
+    <button onclick="completeOrder()">Place Order</button>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products fade-in" id="products"></section>
+
+<!-- QUICK VIEW MODAL -->
+<div class="quick-view-modal" id="quick-view-modal">
+  <div class="modal-content">
+    <span class="close-modal" onclick="closeQuickView()">✖</span>
+    <img id="quick-view-image" src="" alt="Product Image">
+    <h3 id="quick-view-name"></h3>
+    <p class="product-code" id="quick-view-code"></p>
+    <p class="price" id="quick-view-price"></p>
+    <p id="quick-view-description"></p>
+    <button id="quick-view-add">Add to Cart</button>
+    
+  </div>
+        
+</div>
+
+
+
+
+<div class="product-page">
+
+  <img src="images/d1.jpg" class="product-main-img">
+
+  <div class="product-info">
+    <h1>Amber Oud Luxury Fragrance</h1>
+
+    <p class="price">£79.99 <span class="old-price">£129.99</span></p>
+
+    <p class="reviews">★★★★★ (134 reviews)</p>
+
+    <p class="description">
+      A rich, long-lasting Arabic fragrance designed to turn heads. 
+      Smells like luxury designer perfumes at a fraction of the price.
+    </p>
+
+    <p class="benefits">
+      ✔ Lasts 8–12 hours<br>
+      ✔ Premium glass bottle<br>
+      ✔ Perfect for day & night
+    </p>
+
+    <p class="scarcity">🔥 Only 6 left in stock</p>
+
+    <button onclick="addToCart(1)" class="buy-btn">Add to Cart</button>
+
+    <p class="trust">
+      ✔ Free UK Shipping over £50<br>
+      ✔ 14-day returns<br>
+      ✔ Secure checkout
+    </p>
+
+  </div>
+
+</div>
+<div class="emotion">
+  <h2>Why Customers Love It</h2>
+  <p>
+    This isn’t just a fragrance — it’s confidence in a bottle. 
+    Designed to leave a lasting impression wherever you go.
+  </p>
+</div>
+<div class="reviews-section">
+  <h2>Customer Reviews</h2>
+
+  <p>★★★★★ “Smells better than my £200 perfume”</p>
+  <p>★★★★★ “Lasts all day, insane quality”</p>
+  <p>★★★★★ “Got compliments instantly”</p>
+
+</div>
+<div class="bundle">
+  <h2>🔥 Best Value</h2>
+  <p>Get 3 fragrances for £149 (Save £60)</p>
+  <button>Add Bundle to Cart</button>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="luxury-footer" id="footer">
+  <div class="gold-line"></div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h2>Arsishop</h2>
+      <p>Timeless Arabic Fragrance</p>
+    </div>
+    <div class="footer-newsletter">
+      <h3>Join Our World</h3>
+      <p>Get exclusive offers & new drops</p>
+      <form>
+        <input type="email" placeholder="Your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="footer-socials">
+      <h3>Follow Us</h3>
+      <div>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="payments">
+    <i class="fab fa-cc-visa"></i>
+    <i class="fab fa-cc-mastercard"></i>
+    <i class="fab fa-cc-paypal"></i>
+    <i class="fab fa-cc-apple-pay"></i>
+  </div>
+  <p>© 2026 Arsishop. All rights reserved.</p>
+</footer>
+
+<p>
+We use cookies to enhance your experience, provide personalised content, and analyse our traffic. 
+By clicking “Accept”, you agree to our use of cookies. Learn more in our 
+<a href="privacy.html">Privacy Policy</a>.
+</p>
+
+<script src="script.js"></script>
+</body>
+</html>
