@@ -141,22 +141,21 @@ button:hover {
   transform: scale(1.05);
 }
 
-/* ================= PARALLAX ================= */
-.parallax {
-  height: 300px;
-  background: url('images/d8.jpg') center/cover fixed;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
-.parallax h2 {
-  background: rgba(0, 0, 0, 0.6);
-  color: #fff;
-  padding: 15px 40px;
-  border-radius: 10px;
-  font-size: 32px;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ================= PRODUCTS GRID ================= */
 .products {
